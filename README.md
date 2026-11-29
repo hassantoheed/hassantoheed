@@ -1,16 +1,39 @@
-## Hi there 👋
 
-<!--
-**hassantoheed/hassantoheed** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hey, I'm Hassan Toheed! 👋
 
-Here are some ideas to get you started:
+### Aspiring Software Engineer | Tech Enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Building. Learning. Breaking things. Fixing them. 🚀
+
+I'm an A-Level student interested in software development, robotics, and cybersecurity.
+
+### 💻 Tech Stack
+
+- HTML & CSS
+- React.js
+- Python
+- Arduino
+
+### 🔭 Currently Working On
+
+- Developing my Fitness & Gym Website
+- Exploring Python GUI Development
+- Learning Robotics and Cybersecurity
+
+### 🚀 Projects
+
+- Fitness & Gym Website
+- Python GUI Calculator
+- Image Gallery
+
+### 📚 Currently Learning
+
+- Robotics
+- Ethical Hacking
+- Python Programming
+
+### 🤝 Connect With Me
+
+[LinkedIn](https://linkedin.com/in/hassan-toheed-7352133b0) |
+[GitHub](https://github.com/hassantoheed)
+
